@@ -1,0 +1,45 @@
+.hero-section {
+    height: 100vh;
+    background: url(../images/hero-bg.jpg);
+    background-size: cover;
+}
+
+.nav-link {
+    color: white;
+}
+
+.btn {
+    border-radius: 20px;
+}
+
+.nav-icons a {
+    margin-right: 12px;
+}
+
+.nav-item a{
+    color: white;
+    transition: all 0.5 ease;
+}
+
+.nav-item:hover a{
+    color: rgb(230, 210, 36);
+    transform: none;
+}
+.nav-icons i{
+    color: white;
+    transition: all 0.5 ease;
+}
+.nav-icons:hover i{
+   color: rgb(230, 210, 36);
+    transform: none; 
+}
+.section2-text{
+    margin-top: 17%;
+}
+
+.section2-img{
+    border: 2px solid orangered;
+    border-radius: 50%;
+    width: 150px;
+    margin-left: 40px;
+}
