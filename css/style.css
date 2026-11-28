@@ -16,30 +16,78 @@
     margin-right: 12px;
 }
 
-.nav-item a{
+.nav-item a {
     color: white;
     transition: all 0.5 ease;
 }
 
-.nav-item:hover a{
+.nav-item:hover a {
     color: rgb(230, 210, 36);
     transform: none;
 }
-.nav-icons i{
+
+.nav-icons i {
     color: white;
     transition: all 0.5 ease;
 }
-.nav-icons:hover i{
-   color: rgb(230, 210, 36);
-    transform: none; 
+
+.nav-icons:hover i {
+    color: rgb(230, 210, 36);
+    transform: none;
 }
-.section2-text{
+
+.section2-text {
     margin-top: 17%;
 }
 
-.section2-img{
+.section2-img {
     border: 2px solid orangered;
     border-radius: 50%;
     width: 150px;
     margin-left: 40px;
+}
+
+.menu-img {
+    width: 150px;
+    height: 150px;
+    border: 6px solid orange;
+    border-radius: 50%;
+    overflow: hidden;
+
+}
+
+.menu-img img {
+    width: 100%;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+.menu-img img:hover {
+    transform: scale(1.2);
+}
+
+.Menu-Head h1 {
+    text-align: center;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.card img {
+    width: 200px;
+    height: 200px;
+    align-items: center;
+    transition: all 0.5s ease;
+}
+
+.card img:hover {
+    transform: scale(1.1);
+}
+
+.cardfooter a {
+    background-color: orange;
+    padding: 14px;
+    border-radius: 50%;
+
 }
