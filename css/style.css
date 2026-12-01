@@ -3,6 +3,9 @@
     background: url(../images/hero-bg.jpg);
     background-size: cover;
 }
+.fontstyle{
+    font-family: 'Dancing Script', cursive;
+}
 
 .nav-link {
     color: white;
@@ -83,8 +86,15 @@
     align-items: center;
     transition: all 0.5s ease;
 }
+.card-image{
+    text-align: center;
+    padding: 25px;
+
+}
 .card-image img{
-    width: 100px;
+    width: 150px;
+    height: 150px;
+
 }
 
 .card img:hover {
@@ -97,14 +107,14 @@
     border-radius: 50%;
 
 }
-.section4-btn button{
+.section4-btn{
     text-align: center;
 }
 .section4-img img{
     width: 400px;
     height: 500px;
 }
-.section7-head h2{
+.section7-head h1{
     text-align: center;
 }
 .section7-text{
