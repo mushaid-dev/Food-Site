@@ -94,6 +94,7 @@
 .card-image img{
     width: 150px;
     height: 150px;
+    
 
 }
 
@@ -131,14 +132,13 @@
     border-radius: 50%;
     transition: all 0.5 ease;
 }
-.footer-text-icons:hover i{
- color: rgb(230, 210, 36);
- transform: none;
+
+.footer-effect{
+    transition: all 0.5 ease;
 }
-.contact p{
-transition: all o.5 ease;
+.footer-effect:hover{
+    color: rgb(230, 210, 36);
 }
-.contact:hover p{
-    color:rgb(230, 210, 36) ;
-    transform: none;
+.footer-color{
+    color: rgb(230, 227, 227);
 }
