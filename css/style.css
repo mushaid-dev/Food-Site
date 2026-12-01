@@ -73,12 +73,18 @@
 .card {
     border-radius: 12px;
 }
+.card-body{
+    border-radius: 12px;
+}
 
 .card img {
     width: 200px;
     height: 200px;
     align-items: center;
     transition: all 0.5s ease;
+}
+.card-image img{
+    width: 100px;
 }
 
 .card img:hover {
@@ -91,7 +97,38 @@
     border-radius: 50%;
 
 }
+.section4-btn button{
+    text-align: center;
+}
 .section4-img img{
     width: 400px;
     height: 500px;
+}
+.section7-head h2{
+    text-align: center;
+}
+.section7-text{
+    border-radius: 7px;
+}
+.footer-text{
+    text-align: center;
+
+}
+.footer-text-icons i{
+    background: white;
+    color: black;
+    padding: 10px;
+    border-radius: 50%;
+    transition: all 0.5 ease;
+}
+.footer-text-icons:hover i{
+ color: rgb(230, 210, 36);
+ transform: none;
+}
+.contact p{
+transition: all o.5 ease;
+}
+.contact:hover p{
+    color:rgb(230, 210, 36) ;
+    transform: none;
 }
