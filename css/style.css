@@ -81,25 +81,17 @@
 }
 
 .card img {
-    width: 200px;
-    height: 200px;
+    width: 170px;
+    height: 170px;
     align-items: center;
     transition: all 0.5s ease;
 }
-.card-image{
-    text-align: center;
-    padding: 25px;
-
-}
-.card-image img{
-    width: 150px;
-    height: 150px;
-    
-
-}
-
 .card img:hover {
     transform: scale(1.1);
+}
+.card-image{
+    text-align: center;
+    padding: 20px;
 }
 
 .cardfooter a {
